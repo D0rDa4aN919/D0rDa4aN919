@@ -151,5 +151,5 @@
 - [Dannners/CVE-2026-125632_POC](https://github.com/Dannners/CVE-2026-125632_POC) -  - 20 stars
 - [foldynl/QLog](https://github.com/foldynl/QLog) - Amateur radio logbook software - 371 stars
 - [securifera/CVE-2026-90817](https://github.com/securifera/CVE-2026-90817) - REDCap DataImport RCE - 1 stars
-- [harness/harness](https://github.com/harness/harness) - Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and Artifact Registries. - 39167 stars
+- [harness/harness](https://github.com/harness/harness) - Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and Artifact Registries. - 39173 stars
 - [SmtimesIWndr/gdid-reversal](https://github.com/SmtimesIWndr/gdid-reversal) -  - 764 stars
